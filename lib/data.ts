@@ -137,6 +137,27 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+
+  {
+    slug: "ai-medeical-chatbot",
+    name: "AI Medical ChatBot - private project",
+    summary:
+      "AI Medical ChatBot using Griq Api + Vison",
+    tags: ["AI"],
+    stack: ["Generative AI", "LLM", "Groq Api","Langchain-core","prompt engineering","TTS","speech-to-text",'audio-to-text',"open cv"],
+    metric: "Deployed with Gradio",
+    href: "" // TODO: paste your Gradio / Hugging Face Space link
+  },
+  {
+    slug: "ai-skin-specialist-chatbot",
+    name: "AI Dermatologist ChatBot - public",
+    summary:
+      "AI Medical ChatBot using Griq Api + Vison",
+    tags: ["AI"],
+    stack: ["Generative AI", "LLM", "Groq Api","Langchain-core","prompt engineering","TTS","speech-to-text",'audio-to-text',"open cv"],
+    metric: "Deployed with Gradio",
+    href: "https://github.com/aqsakhan22/AI_dermatologist_advice_model" // TODO: paste your Gradio / Hugging Face Space link
+  },
   {
     slug: "ai-weapon-detector",
     name: "AI Resume Reviewer",
