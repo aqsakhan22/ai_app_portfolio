@@ -128,7 +128,7 @@ export type Project = {
   slug: string;
   name: string;
   summary: string;
-  tags: ("AI" | "Mobile" | "Generative AI")[];
+  tags: ("AI" | "Mobile")[];
   stack: string[];
   metric: string;
   href?: string;
@@ -142,7 +142,7 @@ export const projects: Project[] = [
   name: "Qwen HR Policy AI Assistant",
   summary:
     "HR Policy AI Assistant using Fine-Tuned Qwen + LoRA/QLoRA to answer employee HR policy questions.",
-  tags: ["AI", "Generative AI"],
+  tags: ["AI"],
   stack: [
     "Generative AI",
     "Qwen",
