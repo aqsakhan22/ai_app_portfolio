@@ -137,6 +137,28 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+  slug: "qwen-hr-policy-assistant",
+  name: "Qwen HR Policy AI Assistant",
+  summary:
+    "HR Policy AI Assistant using Fine-Tuned Qwen + LoRA/QLoRA to answer employee HR policy questions.",
+  tags: ["AI", "Generative AI", "Fine-Tuning"],
+  stack: [
+    "Generative AI",
+    "Qwen",
+    "LLM",
+    "LoRA",
+    "QLoRA",
+    "Hugging Face",
+    "PEFT",
+    "Transformers",
+    "Gradio",
+    "Python",
+    "Prompt Engineering"
+  ],
+  metric: "Fine-Tuned Qwen + LoRA HR Policy Assistant",
+  href: "" // TODO: paste your Gradio / Hugging Face Space link
+},
 
   {
     slug: "ai-medeical-chatbot",
